@@ -1,0 +1,18 @@
+{
+  "name": "panorama-unified",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start":          "node scripts/start.js",
+    "server":         "cd server && ./venv/bin/python server.py",
+    "mobile":         "cd mobile && npx expo start",
+    "mobile:android": "cd mobile && npx expo start --android",
+    "mobile:ios":     "cd mobile && npx expo start --ios",
+    "setup":          "node scripts/setup.js",
+    "setup:server":   "node scripts/setup-server.js",
+    "setup:mobile":   "cd mobile && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
